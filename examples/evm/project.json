@@ -1,0 +1,89 @@
+{
+  "sample": true,
+  "facts": {
+    "kind": [
+      {
+        "value": "evm",
+        "source": "https://evm.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "name": [
+      {
+        "value": "Example Orchard",
+        "source": "https://evm.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "symbol": [
+      {
+        "value": "XORC",
+        "source": "https://evm.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "website": [
+      {
+        "value": "https://evm.invalid",
+        "source": "https://evm.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "docs": [
+      {
+        "value": "https://evm.invalid/docs",
+        "source": "https://evm.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "purpose": [
+      {
+        "value": "Records test credits for a simulated storage network.",
+        "source": "https://evm.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "network": [
+      {
+        "value": "ethereum",
+        "source": "https://explorer.invalid/ethereum/token/0x123abcde123abcde123abcde123abcde123abcde",
+        "checked": "2026-12-18"
+      }
+    ],
+    "explorer": [
+      {
+        "value": "https://explorer.invalid/ethereum/token/0x123abcde123abcde123abcde123abcde123abcde",
+        "source": "https://explorer.invalid/ethereum/token/0x123abcde123abcde123abcde123abcde123abcde",
+        "checked": "2026-12-18"
+      }
+    ],
+    "decimals": [
+      {
+        "value": "18",
+        "source": "https://explorer.invalid/ethereum/token/0x123abcde123abcde123abcde123abcde123abcde",
+        "checked": "2026-12-18"
+      }
+    ],
+    "total": [
+      {
+        "value": "1000000",
+        "source": "https://explorer.invalid/ethereum/token/0x123abcde123abcde123abcde123abcde123abcde",
+        "checked": "2026-12-18"
+      }
+    ],
+    "address": [
+      {
+        "value": "0x123abcde123abcde123abcde123abcde123abcde",
+        "source": "https://explorer.invalid/ethereum/token/0x123abcde123abcde123abcde123abcde123abcde",
+        "checked": "2026-12-18"
+      }
+    ],
+    "maximum": [
+      {
+        "value": "2000000",
+        "source": "https://evm.invalid/docs",
+        "checked": "2026-12-18"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+# Only release material belongs here.
+*
+!*/
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CHANGELOG.md
+!/SECURITY.md
+!/CONTRIBUTING.md
+!/.github/workflows/check.yml
+!/scripts/*.py
+!/tests/test_*.py
+!/skills/*/SKILL.md
+!/skills/*/references/guide.md
+!/skills/token-project-profile/assets/blank.json
+!/examples/evm/project.json
+!/examples/solana/project.json
+!/examples/native/project.json
+!/examples/evm/expected/*.md
+/private/
+/out/
+/.agents/
+/.claude/

@@ -1,0 +1,87 @@
+{
+  "sample": true,
+  "facts": {
+    "kind": [
+      {
+        "value": "solana",
+        "source": "https://solana.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "name": [
+      {
+        "value": "Example Harbor",
+        "source": "https://solana.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "symbol": [
+      {
+        "value": "XHRB",
+        "source": "https://solana.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "website": [
+      {
+        "value": "https://solana.invalid",
+        "source": "https://solana.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "docs": [
+      {
+        "value": "https://solana.invalid/docs",
+        "source": "https://solana.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "purpose": [
+      {
+        "value": "Records test credits for a simulated storage network.",
+        "source": "https://solana.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "network": [
+      {
+        "value": "solana",
+        "source": "https://explorer.invalid/solana/token/7777777777777777777777777777777777777777777",
+        "checked": "2026-12-18"
+      }
+    ],
+    "explorer": [
+      {
+        "value": "https://explorer.invalid/solana/token/7777777777777777777777777777777777777777777",
+        "source": "https://explorer.invalid/solana/token/7777777777777777777777777777777777777777777",
+        "checked": "2026-12-18"
+      }
+    ],
+    "decimals": [
+      {
+        "value": "6",
+        "source": "https://explorer.invalid/solana/token/7777777777777777777777777777777777777777777",
+        "checked": "2026-12-18"
+      }
+    ],
+    "total": [
+      {
+        "value": "1000000",
+        "source": "https://explorer.invalid/solana/token/7777777777777777777777777777777777777777777",
+        "checked": "2026-12-18"
+      },
+      {
+        "value": "950000",
+        "source": "https://solana.invalid/docs",
+        "checked": "2026-12-18"
+      }
+    ],
+    "address": [
+      {
+        "value": "7777777777777777777777777777777777777777777",
+        "source": "https://explorer.invalid/solana/token/7777777777777777777777777777777777777777777",
+        "checked": "2026-12-18"
+      }
+    ]
+  }
+}

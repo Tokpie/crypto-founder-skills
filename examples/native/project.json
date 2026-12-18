@@ -1,0 +1,75 @@
+{
+  "sample": true,
+  "facts": {
+    "kind": [
+      {
+        "value": "native",
+        "source": "https://native.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "name": [
+      {
+        "value": "Example Ridge",
+        "source": "https://native.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "symbol": [
+      {
+        "value": "XRDG",
+        "source": "https://native.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "website": [
+      {
+        "value": "https://native.invalid",
+        "source": "https://native.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "docs": [
+      {
+        "value": "https://native.invalid/docs",
+        "source": "https://native.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "purpose": [
+      {
+        "value": "Records test credits for a simulated storage network.",
+        "source": "https://native.invalid",
+        "checked": "2026-12-18"
+      }
+    ],
+    "network": [
+      {
+        "value": "example-chain",
+        "source": "https://explorer.invalid/example-chain",
+        "checked": "2026-12-18"
+      }
+    ],
+    "explorer": [
+      {
+        "value": "https://explorer.invalid/example-chain",
+        "source": "https://explorer.invalid/example-chain",
+        "checked": "2026-12-18"
+      }
+    ],
+    "decimals": [
+      {
+        "value": "8",
+        "source": "https://explorer.invalid/example-chain",
+        "checked": "2026-12-18"
+      }
+    ],
+    "total": [
+      {
+        "value": "1000000",
+        "source": "https://explorer.invalid/example-chain",
+        "checked": "2026-12-18"
+      }
+    ]
+  }
+}
