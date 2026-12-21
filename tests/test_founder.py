@@ -28,8 +28,8 @@ def parse(data):
 class Structure(unittest.TestCase):
     def test_skills(self):
         folders = {p.name for p in (ROOT / "skills").iterdir() if p.is_dir()}
-        self.assertEqual(folders, {x[0] for x in reports.SKILLS.values()})
-        self.assertEqual(len(folders), 5)
+        self.assertEqual(folders, {x[0] for x in reports.SKILLS.values()} | {"vesting-schedule-check"})
+        self.assertEqual(len(folders), 6)
         for name in folders:
             path = ROOT / "skills" / name
             text = (path / "SKILL.md").read_text()

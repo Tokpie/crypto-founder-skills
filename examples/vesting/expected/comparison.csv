@@ -1,0 +1,10 @@
+group,date,source_line,expected,scheduled,difference,expected_to_date,scheduled_to_date,difference_to_date,finding
+investors,2027-07-31,2,0,25000,25000,0,25000,25000,early unlock
+investors,2027-08-31,,25000,0,-25000,25000,25000,0,missing unlock
+investors,2027-09-30,3,25000,25000,0,50000,50000,0,match
+investors,2027-10-31,4,25000,25000,0,75000,75000,0,match
+investors,2027-11-30,5,25000,25000,0,100000,100000,0,match
+team,2027-04-30,6,6000,6000,0,6000,6000,0,match
+team,2027-05-31,7,2000,2000,0,8000,8000,0,match
+team,2027-06-30,8,2000,2000,0,10000,10000,0,match
+team,2027-07-31,9,2000,2000,0,12000,12000,0,match

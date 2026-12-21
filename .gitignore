@@ -21,3 +21,8 @@
 /out/
 /.agents/
 /.claude/
+!/examples/vesting/terms.csv
+!/examples/vesting/schedule.csv
+!/examples/vesting/expected/vesting.md
+!/examples/vesting/expected/comparison.csv
+!/examples/vesting/expected/expected.csv

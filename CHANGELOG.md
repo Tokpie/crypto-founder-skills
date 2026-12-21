@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 (2026-12-21)
+
+- Added an offline vesting schedule check with separate terms and schedule CSV files. No project profile or token contract is required.
+- Reported early, missing and incorrect releases per group, including cases where the final totals agree.
+- Added a synthetic example, a reference CSV, a full comparison and tests covering both cliff rules, integer rounding and calendar boundaries.
+- Kept the five existing profile workflows and their sample documents unchanged.
+
 ## 0.1.0 (2026-12-18)
 
 - Added five skills sharing one source-attributed asset profile.
@@ -7,7 +14,7 @@
 - Added EVM, Solana and native examples, sample Markdown, safety checks and repeatable builds.
 - Reviewed platform sources and checked local discovery in Codex CLI and Claude Code.
 
-## Ideas for 0.2
+## Future ideas
 
 - Generate a press kit from reviewed facts and rights-cleared media.
 - Prepare explorer-specific metadata packages with a manual review step.

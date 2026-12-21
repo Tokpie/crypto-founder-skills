@@ -28,20 +28,26 @@ def directory(parent, name, create=False):
         os.close(fd)
 
 
+def read_input(src, filename, limit=LIMIT):
+    require(filename in {"project.json", "terms.csv", "schedule.csv"}, "unexpected input file")
+    fd = os.open(filename, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=src)
+    with os.fdopen(fd, "rb") as stream:
+        info = os.fstat(fd)
+        require(stat.S_ISREG(info.st_mode) and info.st_nlink == 1, "expected ordinary input file")
+        raw = stream.read(limit + 1)
+        require(len(raw) <= limit, f"{filename} too large")
+        return raw.decode("utf-8-sig")
+
+
 def load(root, sample, name):
     with directory(root, "examples" if sample else "private") as base, directory(base, label(name)) as src:
-        fd = os.open("project.json", os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=src)
-        with os.fdopen(fd, "rb") as stream:
-            info = os.fstat(fd)
-            require(stat.S_ISREG(info.st_mode) and info.st_nlink == 1, "expected ordinary profile file")
-            raw = stream.read(LIMIT + 1)
-            require(len(raw) <= LIMIT, "profile too large")
-            return parse(raw.decode("utf-8"), sample)
+        return parse(read_input(src, "project.json"), sample)
 
 
 def write(root, name, files):
     label(name)
     allowed = {filename for _, filename in SKILLS.values()} | {"project.json"}
+    allowed.update({"vesting.md", "comparison.csv", "expected.csv"})
     require(files.keys() <= allowed, "unexpected output file")
     try:
         os.mkdir("out", mode=0o700, dir_fd=root)
