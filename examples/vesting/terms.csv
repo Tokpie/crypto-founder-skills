@@ -1,0 +1,3 @@
+group,start_date,allocation,initial_unlock,cliff_months,end_month,mode,decimals
+investors,2027-01-31,100000,0,6,10,after_cliff,2
+team,2027-01-31,12000,0,3,6,catch_up,2

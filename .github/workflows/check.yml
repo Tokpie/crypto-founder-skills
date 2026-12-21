@@ -19,3 +19,12 @@ jobs:
             python3 scripts/founder.py build --sample "$profile" --out second-"$profile"
             diff -ru out/first-"$profile" out/second-"$profile"
           done
+      - name: Check the vesting example and reference schedule
+        run: |
+          python3 scripts/vesting.py --sample --out vesting-demo
+          diff -ru examples/vesting/expected out/vesting-demo
+          mkdir -p private/recheck
+          cp examples/vesting/terms.csv private/recheck/
+          cp out/vesting-demo/expected.csv private/recheck/schedule.csv
+          python3 scripts/vesting.py --project recheck --out corrected
+          grep -F 'No discrepancies found.' out/corrected/vesting.md
