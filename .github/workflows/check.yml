@@ -28,3 +28,12 @@ jobs:
           cp out/vesting-demo/expected.csv private/recheck/schedule.csv
           python3 scripts/vesting.py --project recheck --out corrected
           grep -F 'No discrepancies found.' out/corrected/vesting.md
+      - name: Reconcile circulating supply and recheck a corrected draft
+        run: |
+          python3 scripts/supply.py --sample --out supply-demo
+          diff -ru examples/supply/expected out/supply-demo
+          mkdir -p private/supply1
+          cp examples/supply/*.csv private/supply1/
+          tail -n 1 examples/supply/reserves.csv >> private/supply1/draft.csv
+          python3 scripts/supply.py --project supply1 --out supply-fixed
+          grep -F 'Both wallet lists match.' out/supply-fixed/supply.md

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 (2026-12-28)
+
+- Added an offline circulating supply check for a single EVM or Solana token. Compare documented reserve wallets with a proposed update using two CSV files.
+- Reported missing, extra and duplicate addresses, balance differences and the effect on implied circulation. Duplicate rows block totals until reviewed.
+- Included a synthetic example, a per-wallet CSV report and regression tests for offsetting errors and mismatched snapshots.
+
 ## 0.2.0 (2026-12-21)
 
 - Added an offline vesting schedule check with separate terms and schedule CSV files. No project profile or token contract is required.

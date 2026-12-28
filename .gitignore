@@ -26,3 +26,7 @@
 !/examples/vesting/expected/vesting.md
 !/examples/vesting/expected/comparison.csv
 !/examples/vesting/expected/expected.csv
+!/examples/supply/reserves.csv
+!/examples/supply/draft.csv
+!/examples/supply/expected/supply.md
+!/examples/supply/expected/wallets.csv

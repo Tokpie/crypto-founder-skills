@@ -1,6 +1,6 @@
 # Crypto Founder Skills
 
-Six open-source [Agent Skills](https://agentskills.io/specification) from the Tokpie team. Check a vesting spreadsheet before launch, or turn one evidence file into a listing review, two independent tracker drafts and a wallet checklist. Use them with any exchange or before choosing one.
+Seven open-source [Agent Skills](https://agentskills.io/specification) from the Tokpie team. Check a vesting schedule before launch or reconcile circulating supply after launch. Turn one evidence file into a listing review, two tracker drafts and a wallet checklist. Use them with any exchange or before choosing one.
 
 **Try the local generator first.** It runs without an AI client, account, API key or network access. It never submits an application.
 
@@ -12,6 +12,31 @@ Use Python 3.10+ on macOS or Linux. No packages to install.
 git clone https://github.com/Tokpie/crypto-founder-skills.git
 cd crypto-founder-skills
 ```
+
+### Check circulating supply before updating CoinGecko
+
+**Did a reserve wallet get left out?** Compare two wallet lists for one EVM or Solana token. The check finds missing, unexpected and duplicate addresses and different balances, even when errors cancel out.
+
+```sh
+python3 scripts/supply.py --sample --out supply-demo
+```
+
+In the [sample report](examples/supply/expected/supply.md), the draft leaves out the 100,000 tokens on line 6 of [reserves.csv](examples/supply/reserves.csv). That puts **800,000 tokens in circulation instead of 700,000**. Open [wallets.csv](examples/supply/expected/wallets.csv) to see every comparison.
+
+To check your own numbers, start with two templates.
+
+```sh
+umask 077
+mkdir -p private && mkdir private/supply1 && cp examples/supply/*.csv private/supply1/
+```
+
+Replace the sample data in both files. Use independently documented exclusions in `reserves.csv` and the proposed update in [draft.csv](examples/supply/draft.csv). Use the same token, network, time and total supply. See the [CSV guide](skills/circulating-supply-check/references/guide.md) for units and limits.
+
+```sh
+python3 scripts/supply.py --project supply1 --out supply-review
+```
+
+Open `out/supply-review/supply.md`. Resolve duplicates before relying on totals. This check cannot decide which wallets belong on either list, read live balances or find an address absent from both. Use a fresh output name each time.
 
 ### Check a token vesting schedule
 
@@ -45,7 +70,7 @@ Inspect [each difference](examples/vesting/expected/comparison.csv) and [the exp
 
 ### Review a project profile
 
-The other five skills use one `project.json`. Run the sample bundle from the checkout.
+The five profile skills use one `project.json`. Run the sample bundle from the checkout.
 
 ```sh
 python3 scripts/founder.py check --sample evm
@@ -111,9 +136,9 @@ If that directory already exists, copy only missing skill folders after inspecti
 
 > Use the local EVM sample project. Prepare a listing readiness report and draft the CoinGecko application. Flag missing evidence and save the drafts locally in fresh folders. Do not submit anything.
 
-For the standalone spreadsheet check, use [vesting-schedule-check](skills/vesting-schedule-check/SKILL.md) with a synthetic sample.
+For the standalone checks, try [circulating-supply-check](skills/circulating-supply-check/SKILL.md) or [vesting-schedule-check](skills/vesting-schedule-check/SKILL.md) with synthetic samples.
 
-On 2026-12-21, Codex CLI 0.145.0 and Claude Code 2.1.224 each discovered all six project skills in an isolated checkout. This tested local discovery. Model routing and end-to-end behavior across client versions remain unverified. Use the offline CLI for any data you cannot share with a model provider.
+On 2026-12-28, Codex CLI 0.145.0 and Claude Code 2.1.224 each discovered all seven project skills in an isolated checkout. This tested local discovery. Model routing and end-to-end behavior across client versions remain unverified. Use the offline CLI for any data you cannot share with a model provider.
 
 ## Scope and safety
 

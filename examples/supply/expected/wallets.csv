@@ -1,0 +1,4 @@
+wallet,reserve_lines,reserve_balances,draft_lines,draft_balances,circulating_gap,finding
+0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1,4,150000,4,150000,0,match
+0xb2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2,5,50000,5,50000,0,match
+0xc3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3,6,100000,,,100000,missing from draft
