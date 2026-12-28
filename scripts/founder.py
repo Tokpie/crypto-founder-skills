@@ -29,7 +29,8 @@ def directory(parent, name, create=False):
 
 
 def read_input(src, filename, limit=LIMIT):
-    require(filename in {"project.json", "terms.csv", "schedule.csv"}, "unexpected input file")
+    require(filename in {"project.json", "terms.csv", "schedule.csv", "reserves.csv", "draft.csv"},
+            "unexpected input file")
     fd = os.open(filename, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=src)
     with os.fdopen(fd, "rb") as stream:
         info = os.fstat(fd)
@@ -48,6 +49,7 @@ def write(root, name, files):
     label(name)
     allowed = {filename for _, filename in SKILLS.values()} | {"project.json"}
     allowed.update({"vesting.md", "comparison.csv", "expected.csv"})
+    allowed.update({"supply.md", "wallets.csv"})
     require(files.keys() <= allowed, "unexpected output file")
     try:
         os.mkdir("out", mode=0o700, dir_fd=root)
