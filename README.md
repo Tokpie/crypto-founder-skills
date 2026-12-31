@@ -150,7 +150,7 @@ On 2026-12-28, Codex CLI 0.145.0 and Claude Code 2.1.224 each discovered all sev
 
 - [Compare exchange listing costs](https://tokpie.io/blog/crypto-exchange-listing-fees-2026/) and identify questions to ask about fees.
 - [Read Tokpie's listing guide](https://tokpie.io/blog/token-listing-on-tokpie-exchange/) for one venue's process.
-- [Explore listing on Tokpie](https://docs.google.com/forms/d/e/1FAIpQLSfTdrz7-eSYaA6NaXc9FttDdIaTW92BqhuunZSD9dgmbM7vBQ/viewform) via the commercial Google Form, only if you choose.
+- [Explore listing on Tokpie](https://tokpie.io/get-listed/) to check supported networks, trading pairs and fees before you apply.
 
 These links are optional. The tools work independently of Tokpie. No backlink or commercial inquiry is required.
 

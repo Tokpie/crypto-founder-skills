@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Updated the optional Tokpie link in the README so founders can review listing terms before opening the application form.
+
 ## 0.3.0 (2026-12-28)
 
 - Added an offline circulating supply check for a single EVM or Solana token. Compare documented reserve wallets with a proposed update using two CSV files.
